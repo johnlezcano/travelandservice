@@ -1,0 +1,21 @@
+# Travel & Service project status
+
+- [x] 1. Review existing website
+- [x] 2. Understand business and target customers
+- [ ] 3. Confirm domain/DNS access - domain owner/cutover still pending
+- [x] 4. Confirm GitHub
+- [x] 5. Confirm Vercel
+- [x] 6. Define sitemap and positioning
+- [x] 7. Confirm branding/design direction - build direction approved; original logo asset still to replace
+- [x] 8. Write website content - Spanish and English v1 complete
+- [ ] 9. Prepare images/assets - CMS slots are ready; real photos/testimonials/original logo are still needed
+- [x] 10. Build responsive website
+- [ ] 11. Deploy through GitHub + Vercel - infrastructure exists; this rebuild still needs to be uploaded/deployed
+- [ ] 12. Connect production domain
+- [ ] 13. Configure business email if needed
+- [ ] 14. Configure lead/contact form - form code is complete; delivery endpoint is still needed
+- [ ] 15. Configure Google Search Console
+- [ ] 16. Configure Google Analytics - GA4 code is complete; Measurement ID is still needed
+- [ ] 17. Add optional integrations - WhatsApp and Instagram profile links are included; live Instagram feed/other integrations need credentials
+- [ ] 18. Perform final QA - source QA passed; production/device/integration QA remains
+- [ ] 19. Website live and operational

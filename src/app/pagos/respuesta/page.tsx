@@ -1,0 +1,2 @@
+import { Suspense } from 'react'; import { PaymentResult } from '@/components/PaymentResult'; import { SiteShell } from '@/components/SiteShell'
+export default function Page(){return <SiteShell lang="es" alternateHref="/en/payments/result"><section className="section result-section"><div className="container narrow"><Suspense fallback={<div className="status-card">Verificando…</div>}><PaymentResult lang="es"/></Suspense></div></section></SiteShell>}
