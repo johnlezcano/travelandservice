@@ -1,6 +1,5 @@
-import { defineConfig, isDev } from 'sanity'
+import { defineConfig } from 'sanity'
 import { structureTool } from 'sanity/structure'
-import { visionTool } from '@sanity/vision'
 import { schemaTypes } from './schemaTypes'
 
 const projectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'demo1234'
@@ -11,6 +10,6 @@ export default defineConfig({
   title: 'Travel & Service CMS',
   projectId,
   dataset,
-  plugins: [structureTool(), ...(isDev ? [visionTool()] : [])],
+  plugins: [structureTool()],
   schema: { types: schemaTypes }
 })
